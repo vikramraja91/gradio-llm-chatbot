@@ -1,0 +1,23 @@
+# Ignore Python cache & environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Ignore virtual environment folders
+.venv/
+env/
+venv/
+
+# Ignore dotenv & local config files
+.env
+*.env
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore macOS and Windows system files
+.DS_Store
+Thumbs.db
